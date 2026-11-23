@@ -230,4 +230,4 @@ DecisionTreeClassifier                                 : XOR 1.0
 
 ---
 
-[⬅️ Day54](Day54.md) · [🏠 전체 목차](../README.md)
+[⬅️ Day54](Day54.md) · [🏠 전체 목차](../README.md) · [Day57 ➡️](Day57.md)
