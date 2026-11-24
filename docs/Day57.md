@@ -226,4 +226,4 @@ create_agent(model, tools, system_prompt)
 
 ---
 
-[⬅️ Day56](Day56.md) · [🏠 전체 목차](../README.md)
+[⬅️ Day56](Day56.md) · [🏠 전체 목차](../README.md) · [Day58 ➡️](Day58.md)

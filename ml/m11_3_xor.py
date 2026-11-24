@@ -26,11 +26,11 @@ model.fit(x_data, y_data)
 #4. 평가, 예측
 y_predict = model.predict(x_data)
 result = model.score(x_data, y_data)
-print("model.score: ", result)
+print("model.score :", result)
 
 acc = accuracy_score(y_data, y_predict)
 print("accuracy_score :", acc)
 
-# model.score:  0.5
+# model.score : 0.5
 # accuracy_score : 0.5
 # -> 4 개 중 2 개만 맞혔다 (Perceptron 은 random_state 를 주지 않으면 데이터를 섞는 순서가 달라 실행마다 바뀔 수 있다). 직선 하나로는 아무리 잘 그어도 4 개 중 3 개(0.75)까지만 맞힐 수 있다

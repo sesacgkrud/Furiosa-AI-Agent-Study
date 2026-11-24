@@ -34,10 +34,10 @@ model.fit(x_data, y_data)
 #4. 평가, 예측
 y_predict = model.predict(x_data)
 result = model.score(x_data, y_data)
-print("acc: ", result)
+print("acc :", result)
 
 acc = accuracy_score(y_data, np.round(y_predict))
 print("accuracy_score :", acc)
 
-# acc:  1.0
+# acc : 1.0
 # accuracy_score : 1.0

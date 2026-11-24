@@ -38,12 +38,12 @@ model.fit(x_data, y_data, epochs=100)
 #4. 평가, 예측
 y_predict = model.predict(x_data)
 result = model.evaluate(x_data, y_data)
-print("acc: ", result[1])
+print("acc :", result[1])
 
 acc = accuracy_score(y_data, np.round(y_predict))
 print("accuracy_score :", acc)
 
-# acc:  0.75
+# acc : 0.75
 # accuracy_score : 0.75
 # -> 시드를 고정해도 실행마다 0.25 / 0.5 / 0.75 로 달라진다
 # -> epochs 를 늘려도 직선 하나라서 최대 0.75 (4 개 중 3 개) 를 넘을 수 없다

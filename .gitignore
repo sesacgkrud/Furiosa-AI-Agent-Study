@@ -26,3 +26,6 @@ _db/
 # Python
 __pycache__/
 *.pyc
+
+# CatBoost 훈련 기록 (CatBoost 를 실행한 폴더에 자동 생성)
+catboost_info/
