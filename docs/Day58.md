@@ -209,4 +209,4 @@ Stacking : 다른 모델 × 여러 개의 예측값 -> 새 컬럼 -> 2단계 모
 
 ---
 
-[⬅️ Day57](Day57.md) · [🏠 전체 목차](../README.md)
+[⬅️ Day57](Day57.md) · [🏠 전체 목차](../README.md) · [Day59 ➡️](Day59.md)

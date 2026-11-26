@@ -68,6 +68,7 @@ AI 개발자 양성 과정 학습 기록입니다. 각 Day를 클릭하면 그�
 | **[Day56](docs/Day56.md)** | BatchNormalization 위치 비교 (없음 · keras 방식 · 2015 논문 방식) & 논리 게이트 AND · OR · XOR & XOR 문제 해결 (다층 퍼셉트론 · DecisionTree) | 2026-11-20 | BatchNormalization 위치, Activation, use_bias, Perceptron, LinearSVC, XOR 문제, 다층 퍼셉트론 |
 | **[Day57](docs/Day57.md)** | **(퓨리오사 NPU)** RNGD LangChain Agent (create_agent 메시지 흐름 · 도구 4 개 선택 · recursion_limit 단계 제한 · 도구 오류 try / except · while + input() 계산 Agent 미니 프로젝트) | 2026-11-23 | **(퓨리오사 NPU)** create_agent, system_prompt, messages, ToolMessage, recursion_limit, GraphRecursionError, ZeroDivisionError, while True |
 | **[Day58](docs/Day58.md)** | 앙상블 Bagging (BaggingRegressor · bootstrap) & Voting (hard · soft, XGBoost · LightGBM · CatBoost · RandomForest) & Stacking (for 문 직접 구현 · StackingClassifier) | 2026-11-24 | BaggingRegressor, bootstrap, max_samples, VotingClassifier, hard · soft voting, LGBMClassifier, CatBoostClassifier, Stacking, StackingClassifier, final_estimator |
+| **[Day59](docs/Day59.md)** | 모델 저장 · 불러오기 (joblib · pickle · XGBoost save_model · load_model) & 상관계수 (df.corr · seaborn heatmap) | 2026-11-25 | joblib.dump · load, pickle.dump · load, save_model, load_model, set_params, early_stopping_rounds, df.corr, sns.heatmap |
 
 ---
 
@@ -133,7 +134,8 @@ C:\furiosa_study\
 │   ├── m09_RandomSearchCV_00.py ~ m09_RandomSearchCV_02_diabetes.py  (Day46)
 │   ├── m10_HalvingGridSearchCV.py                                    (Day47)
 │   ├── m11_1_and.py ~ m14_5_xor_resolved2.py                         (Day56)
-│   └── m15_Bagging01_california.py ~ m18_Stacking03_diabetes.py      (Day58)
+│   ├── m15_Bagging01_california.py ~ m18_Stacking03_diabetes.py      (Day58)
+│   └── m19_joblib1_save.py ~ m22_correlation3.py                     (Day59)
 ├─── furiosa01_rngd/                                                  (Furiosa RNGD 실습 1)
 │   ├── f01_furiosa_test.py                                           (Day42)
 │   ├── f02_tutorial.py ~ f04_fxb_direct_select.py                    (Day43)
@@ -191,7 +193,7 @@ C:\furiosa_study\
 ├─── docs/                                                            (Day별 상세 학습 기록)
 │   ├── Day01.md
 │   ├── Day02.md
-│   └── ... Day58.md
+│   └── ... Day59.md
 ├─── README.md                                                        (전체 목차)
 ├─── .env                                                             (API 키 - .gitignore 제외)
 ├─── .gitignore
@@ -204,11 +206,11 @@ C:\furiosa_study\
 
 **기간:** 2026-08-31 ~ 2026-12-24 (토요일, 일요일, 법정 공휴일 제외: 추석 3일, 한글날 1일, 대체공휴일 1일)  
 **총 수업일:** 80일 (640시간)  
-**완료:** 58일 (Day01 ~ Day58)  
-**완료 시간:** 464시간  
-**완료율: 73%**
+**완료:** 59일 (Day01 ~ Day59)  
+**완료 시간:** 472시간  
+**완료율: 74%**
 
 ---
 
-**마지막 업데이트:** 2026-11-24  
-**최근 학습:** [Day58](docs/Day58.md) - 앙상블 Bagging & Voting (hard · soft, LightGBM · CatBoost) & Stacking (직접 구현 · StackingClassifier)
+**마지막 업데이트:** 2026-11-26  
+**최근 학습:** [Day59](docs/Day59.md) - 모델 저장 · 불러오기 (joblib · pickle · XGBoost save_model) & 상관계수 (df.corr · heatmap)
