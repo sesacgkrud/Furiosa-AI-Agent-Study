@@ -69,6 +69,7 @@ AI 개발자 양성 과정 학습 기록입니다. 각 Day를 클릭하면 그�
 | **[Day57](docs/Day57.md)** | **(퓨리오사 NPU)** RNGD LangChain Agent (create_agent 메시지 흐름 · 도구 4 개 선택 · recursion_limit 단계 제한 · 도구 오류 try / except · while + input() 계산 Agent 미니 프로젝트) | 2026-11-23 | **(퓨리오사 NPU)** create_agent, system_prompt, messages, ToolMessage, recursion_limit, GraphRecursionError, ZeroDivisionError, while True |
 | **[Day58](docs/Day58.md)** | 앙상블 Bagging (BaggingRegressor · bootstrap) & Voting (hard · soft, XGBoost · LightGBM · CatBoost · RandomForest) & Stacking (for 문 직접 구현 · StackingClassifier) | 2026-11-24 | BaggingRegressor, bootstrap, max_samples, VotingClassifier, hard · soft voting, LGBMClassifier, CatBoostClassifier, Stacking, StackingClassifier, final_estimator |
 | **[Day59](docs/Day59.md)** | 모델 저장 · 불러오기 (joblib · pickle · XGBoost save_model · load_model) & 상관계수 (df.corr · seaborn heatmap) | 2026-11-25 | joblib.dump · load, pickle.dump · load, save_model, load_model, set_params, early_stopping_rounds, df.corr, sns.heatmap |
+| **Day60** | ReAct: Synergizing Reasoning and Acting in Language Models (ReAct) 논문 발표 | 2026-11-26 | ReAct, Reasoning + Acting |
 
 ---
 
@@ -206,9 +207,9 @@ C:\furiosa_study\
 
 **기간:** 2026-08-31 ~ 2026-12-24 (토요일, 일요일, 법정 공휴일 제외: 추석 3일, 한글날 1일, 대체공휴일 1일)  
 **총 수업일:** 80일 (640시간)  
-**완료:** 59일 (Day01 ~ Day59)  
-**완료 시간:** 472시간  
-**완료율: 74%**
+**완료:** 60일 (Day01 ~ Day60)  
+**완료 시간:** 480시간  
+**완료율: 75%**
 
 ---
 
