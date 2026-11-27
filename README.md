@@ -70,6 +70,7 @@ AI 개발자 양성 과정 학습 기록입니다. 각 Day를 클릭하면 그�
 | **[Day58](docs/Day58.md)** | 앙상블 Bagging (BaggingRegressor · bootstrap) & Voting (hard · soft, XGBoost · LightGBM · CatBoost · RandomForest) & Stacking (for 문 직접 구현 · StackingClassifier) | 2026-11-24 | BaggingRegressor, bootstrap, max_samples, VotingClassifier, hard · soft voting, LGBMClassifier, CatBoostClassifier, Stacking, StackingClassifier, final_estimator |
 | **[Day59](docs/Day59.md)** | 모델 저장 · 불러오기 (joblib · pickle · XGBoost save_model · load_model) & 상관계수 (df.corr · seaborn heatmap) | 2026-11-25 | joblib.dump · load, pickle.dump · load, save_model, load_model, set_params, early_stopping_rounds, df.corr, sns.heatmap |
 | **Day60** | ReAct: Synergizing Reasoning and Acting in Language Models (ReAct) 논문 발표 | 2026-11-26 | ReAct, Reasoning + Acting |
+| **Day61** | PoC 기업 연계 프로젝트 미팅 준비 및 미팅 진행 & 논문 공부 | 2026-11-27 | - |
 
 ---
 
@@ -207,11 +208,11 @@ C:\furiosa_study\
 
 **기간:** 2026-08-31 ~ 2026-12-24 (토요일, 일요일, 법정 공휴일 제외: 추석 3일, 한글날 1일, 대체공휴일 1일)  
 **총 수업일:** 80일 (640시간)  
-**완료:** 60일 (Day01 ~ Day60)  
-**완료 시간:** 480시간  
-**완료율: 75%**
+**완료:** 61일 (Day01 ~ Day61)  
+**완료 시간:** 488시간  
+**완료율: 76%**
 
 ---
 
-**마지막 업데이트:** 2026-11-26  
+**마지막 업데이트:** 2026-11-27  
 **최근 학습:** [Day59](docs/Day59.md) - 모델 저장 · 불러오기 (joblib · pickle · XGBoost save_model) & 상관계수 (df.corr · heatmap)
