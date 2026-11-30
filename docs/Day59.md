@@ -184,4 +184,4 @@ sns.heatmap(data=df.corr(), square=True, annot=True, cbar=True); plt.show()
 
 ---
 
-[⬅️ Day58](Day58.md) · [🏠 전체 목차](../README.md)
+[⬅️ Day58](Day58.md) · [🏠 전체 목차](../README.md) · [Day62 ➡️](Day62.md)

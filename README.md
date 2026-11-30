@@ -71,6 +71,7 @@ AI 개발자 양성 과정 학습 기록입니다. 각 Day를 클릭하면 그�
 | **[Day59](docs/Day59.md)** | 모델 저장 · 불러오기 (joblib · pickle · XGBoost save_model · load_model) & 상관계수 (df.corr · seaborn heatmap) | 2026-11-25 | joblib.dump · load, pickle.dump · load, save_model, load_model, set_params, early_stopping_rounds, df.corr, sns.heatmap |
 | **Day60** | ReAct: Synergizing Reasoning and Acting in Language Models (ReAct) 논문 발표 | 2026-11-26 | ReAct, Reasoning + Acting |
 | **Day61** | PoC 기업 연계 프로젝트 미팅 준비 및 미팅 진행 & 논문 공부 | 2026-11-27 | - |
+| **[Day62](docs/Day62.md)** | PyTorch 입문 (Miniconda 가상환경 설치 · GPU · CUDA 확인 & tensor device · .cuda() · set_default_device & nn.Linear · MSELoss · SGD 선형 회귀 훈련 루프) | 2026-11-30 | torch.cuda.is_available, .cuda(), set_default_device, nn.Linear, MSELoss, optim.SGD, backward · step |
 
 ---
 
@@ -141,23 +142,25 @@ C:\furiosa_study\
 ├─── furiosa01_rngd/                                                  (Furiosa RNGD 실습 1)
 │   ├── f01_furiosa_test.py                                           (Day42)
 │   ├── f02_tutorial.py ~ f04_fxb_direct_select.py                    (Day43)
-│   └── f05_langchain.py ~ f08_pkg02_stream.py · a_kingkeras.py       (Day45)
+│   └── f05_langchain.py ~ f08_pkg02_stream.py, a_kingkeras.py        (Day45)
 ├─── furiosa02_rngd/                                                  (Furiosa RNGD 실습 2 - 응답 시간 · TTFC · TPS · 동시 요청 · KV Cache · RPS · overlap 스케줄링 · Tool Calling · Agent)
-│   ├── f11_basic.py ~ f18_compare.py · kingkeras.py                  (Day47)
-│   ├── f21_continuous_batching1.py ~ f22_kv_cache2.py · kingkeras.py (Day48)
-│   ├── f21_..._batching3.py · f23_prefix_cache1.py ~ f29_...py       (Day49)
+│   ├── f11_basic.py ~ f18_compare.py, kingkeras.py                   (Day47)
+│   ├── f21_continuous_batching1.py ~ f22_kv_cache2.py, kingkeras.py  (Day48)
+│   ├── f21_..._batching3.py, f23_prefix_cache1.py ~ f29_...py        (Day49)
 │   ├── f30_overlap_eager1.py ~ f30_overlap_eager2.py                 (Day51)
-│   ├── f31_tool_test.py ~ f34_multi_tools.py · kingkeras.py          (Day54)
+│   ├── f31_tool_test.py ~ f34_multi_tools.py, kingkeras.py           (Day54)
 │   └── f35_agent1.py ~ f39_agent_project.py                          (Day57)
 ├─── python/                                                          (파이썬 map · lambda · 데코레이터 실습)
 │   ├── p01_map.py ~ p02_lambda3.py                                   (Day48)
 │   └── p03_Decorator.py ~ p04_Deco_timer.py                          (Day54)
 ├─── python_pkg/                                                      (파이썬 모듈 · 패키지 실습)
 │   ├── p01_car.py ~ p51_from_module.py                               (Day45)
-│   └── machine/ · machine/test/                                      (Day45 패키지 실습 모듈)
+│   └── machine/, machine/test/                                       (Day45 패키지 실습 모듈)
 ├─── pandas/                                                          (pandas 결측치 · 이상치 처리 · loc · iloc 실습)
 │   ├── pd01_bogan1_interpolate.py ~ pd06_loc_iloc2_range.py          (Day52)
 │   └── pd06_loc_iloc3_conditions.py ~ pd07_outlier2.py               (Day53)
+├─── Pytorch/                                                         (PyTorch 실습)
+│   └── test0001.py, torch01_gpu.py ~ torch04_1.py                    (Day62)
 ├─── _save/                                                           (저장한 모델 / 가중치 - .gitignore 제외)
 │   ├── keras29/ ~ keras34/                                           (model.save / save_weights / ModelCheckpoint 저장 파일)
 │   ├── keras44/                                                      (cat_dog MCP 저장 파일)
@@ -195,7 +198,7 @@ C:\furiosa_study\
 ├─── docs/                                                            (Day별 상세 학습 기록)
 │   ├── Day01.md
 │   ├── Day02.md
-│   └── ... Day59.md
+│   └── ... Day62.md
 ├─── README.md                                                        (전체 목차)
 ├─── .env                                                             (API 키 - .gitignore 제외)
 ├─── .gitignore
@@ -208,11 +211,11 @@ C:\furiosa_study\
 
 **기간:** 2026-08-31 ~ 2026-12-24 (토요일, 일요일, 법정 공휴일 제외: 추석 3일, 한글날 1일, 대체공휴일 1일)  
 **총 수업일:** 80일 (640시간)  
-**완료:** 61일 (Day01 ~ Day61)  
-**완료 시간:** 488시간  
-**완료율: 76%**
+**완료:** 62일 (Day01 ~ Day62)  
+**완료 시간:** 496시간  
+**완료율: 78%**
 
 ---
 
-**마지막 업데이트:** 2026-11-27  
-**최근 학습:** [Day59](docs/Day59.md) - 모델 저장 · 불러오기 (joblib · pickle · XGBoost save_model) & 상관계수 (df.corr · heatmap)
+**마지막 업데이트:** 2026-11-30  
+**최근 학습:** [Day62](docs/Day62.md) - PyTorch 입문 (GPU · CUDA 확인 & tensor device · set_default_device & nn.Linear 선형 회귀 훈련 루프)
