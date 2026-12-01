@@ -230,4 +230,4 @@ optimizer.step()           : 가중치 갱신
 
 ---
 
-[⬅️ Day59](Day59.md) · [🏠 전체 목차](../README.md)
+[⬅️ Day59](Day59.md) · [🏠 전체 목차](../README.md) · [Day63 ➡️](Day63.md)
