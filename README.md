@@ -73,6 +73,7 @@ AI 개발자 양성 과정 학습 기록입니다. 각 Day를 클릭하면 그�
 | **Day61** | PoC 기업 연계 프로젝트 미팅 준비 및 미팅 진행 & 논문 공부 | 2026-11-27 | - |
 | **[Day62](docs/Day62.md)** | PyTorch 입문 (Miniconda 가상환경 설치 · GPU · CUDA 확인 & tensor device · .cuda() · set_default_device & nn.Linear · MSELoss · SGD 선형 회귀 훈련 루프) | 2026-11-30 | torch.cuda.is_available, .cuda(), set_default_device, nn.Linear, MSELoss, optim.SGD, backward · step |
 | **[Day63](docs/Day63.md)** | PyTorch 평가 · 예측 (model.train · model.eval · torch.no_grad, evaluate 함수) & GPU 에서 훈련 · 평가 · 예측 (torch.device · .to(DEVICE)) | 2026-12-01 | model.eval, torch.no_grad, evaluate, torch.device, .to(DEVICE) |
+| **[Day64](docs/Day64.md)** | PyTorch Standard Scaling 직접 구현 & torch.no_grad 확인 & nn.Sequential 깊은 모델 & 다중 입력 · 다중 출력 (MLP) & train / test 분리 | 2026-12-02 | Standard Scaling, torch.mean · torch.std (dim=0), nn.Sequential, .cpu().numpy(), train / test 분리 |
 
 ---
 
@@ -162,7 +163,8 @@ C:\furiosa_study\
 │   └── pd06_loc_iloc3_conditions.py ~ pd07_outlier2.py               (Day53)
 ├─── Pytorch/                                                         (PyTorch 실습)
 │   ├── test0001.py, torch01_gpu.py ~ torch04_1.py                    (Day62)
-│   └── torch04_1.py, torch04_2_gpu.py                                (Day63)
+│   ├── torch04_1.py, torch04_2_gpu.py                                (Day63)
+│   └── torch05_scale.py ~ torch09_train_test1.py                     (Day64)
 ├─── _save/                                                           (저장한 모델 / 가중치 - .gitignore 제외)
 │   ├── keras29/ ~ keras34/                                           (model.save / save_weights / ModelCheckpoint 저장 파일)
 │   ├── keras44/                                                      (cat_dog MCP 저장 파일)
@@ -200,7 +202,7 @@ C:\furiosa_study\
 ├─── docs/                                                            (Day별 상세 학습 기록)
 │   ├── Day01.md
 │   ├── Day02.md
-│   └── ... Day63.md
+│   └── ... Day64.md
 ├─── README.md                                                        (전체 목차)
 ├─── .env                                                             (API 키 - .gitignore 제외)
 ├─── .gitignore
@@ -213,11 +215,11 @@ C:\furiosa_study\
 
 **기간:** 2026-08-31 ~ 2026-12-24 (토요일, 일요일, 법정 공휴일 제외: 추석 3일, 한글날 1일, 대체공휴일 1일)  
 **총 수업일:** 80일 (640시간)  
-**완료:** 63일 (Day01 ~ Day63)  
-**완료 시간:** 504시간  
-**완료율: 79%**
+**완료:** 64일 (Day01 ~ Day64)  
+**완료 시간:** 512시간  
+**완료율: 80%**
 
 ---
 
-**마지막 업데이트:** 2026-12-01  
-**최근 학습:** [Day63](docs/Day63.md) - PyTorch 평가 · 예측 (model.eval · torch.no_grad) & GPU 훈련 (torch.device · .to(DEVICE))
+**마지막 업데이트:** 2026-12-02  
+**최근 학습:** [Day64](docs/Day64.md) - PyTorch Standard Scaling & nn.Sequential 다중 입력 · 다중 출력 (MLP) & train / test 분리

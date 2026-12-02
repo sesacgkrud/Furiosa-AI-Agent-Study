@@ -151,4 +151,4 @@ x = x.to(DEVICE) / model = model.to(DEVICE) / x_new = x_new.to(DEVICE)
 
 ---
 
-[⬅️ Day62](Day62.md) · [🏠 전체 목차](../README.md)
+[⬅️ Day62](Day62.md) · [🏠 전체 목차](../README.md) · [Day64 ➡️](Day64.md)
