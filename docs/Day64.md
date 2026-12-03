@@ -274,4 +274,4 @@ model.predict(x).numpy 배열         with torch.no_grad(): model(x) -> .cpu().n
 
 ---
 
-[⬅️ Day63](Day63.md) · [🏠 전체 목차](../README.md)
+[⬅️ Day63](Day63.md) · [🏠 전체 목차](../README.md) · [Day65 ➡️](Day65.md)
