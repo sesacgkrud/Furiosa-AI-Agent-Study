@@ -75,6 +75,9 @@ AI 개발자 양성 과정 학습 기록입니다. 각 Day를 클릭하면 그�
 | **[Day63](docs/Day63.md)** | PyTorch 평가 · 예측 (model.train · model.eval · torch.no_grad, evaluate 함수) & GPU 에서 훈련 · 평가 · 예측 (torch.device · .to(DEVICE)) | 2026-12-01 | model.eval, torch.no_grad, evaluate, torch.device, .to(DEVICE) |
 | **[Day64](docs/Day64.md)** | PyTorch Standard Scaling 직접 구현 & torch.no_grad 확인 & nn.Sequential 깊은 모델 & 다중 입력 · 다중 출력 (MLP) & train / test 분리 | 2026-12-02 | Standard Scaling, torch.mean · torch.std (dim=0), nn.Sequential, .cpu().numpy(), train / test 분리 |
 | **[Day65](docs/Day65.md)** | PyTorch train_test_split & 이진 분류 (Sigmoid · BCELoss · accuracy_score: cancer · santander) & 회귀 (MSELoss · r2_score: california · diabetes) | 2026-12-03 | train_test_split, nn.Sigmoid, BCELoss, accuracy_score, MSELoss, r2_score |
+| **Day66** | You Only Look Once: Unified, Real-Time Object Detection (YOLO) 논문 발표 | 2026-12-04 | YOLO, Real-Time Object Detection |
+| **Day67** | 순전파 · 역전파 손계산 (연쇄 법칙으로 기울기를 구해 가중치 갱신) | 2026-12-07 | 순전파, 역전파, 연쇄 법칙 (Chain Rule), 가중치 갱신 |
+| **[Day68](docs/Day68.md)** | PyTorch 다중 분류 (CrossEntropyLoss · argmax · accuracy_score: iris) & 랜덤 고정 (random · numpy · torch · cuda seed) | 2026-12-08 | nn.CrossEntropyLoss, torch.long, torch.argmax, torch.manual_seed, 랜덤 고정 |
 
 ---
 
@@ -166,7 +169,8 @@ C:\furiosa_study\
 │   ├── test0001.py, torch01_gpu.py ~ torch04_1.py                    (Day62)
 │   ├── torch04_1.py, torch04_2_gpu.py                                (Day63)
 │   ├── torch05_scale.py ~ torch09_train_test1.py                     (Day64)
-│   └── torch09_train_test2.py ~ torch11_regression_02_diabetes.py    (Day65)
+│   ├── torch09_train_test2.py ~ torch11_regression_02_diabetes.py    (Day65)
+│   └── torch12_multiple_00_iris.py, torch13_random_fix.py            (Day68)
 ├─── _save/                                                           (저장한 모델 / 가중치 - .gitignore 제외)
 │   ├── keras29/ ~ keras34/                                           (model.save / save_weights / ModelCheckpoint 저장 파일)
 │   ├── keras44/                                                      (cat_dog MCP 저장 파일)
@@ -204,8 +208,9 @@ C:\furiosa_study\
 ├─── docs/                                                            (Day별 상세 학습 기록)
 │   ├── Day01.md
 │   ├── Day02.md
-│   └── ... Day65.md
+│   └── ... Day68.md
 ├─── README.md                                                        (전체 목차)
+├─── dataset.txt                                                      (실습 데이터셋 번호 · 이름 목록)
 ├─── .env                                                             (API 키 - .gitignore 제외)
 ├─── .gitignore
 └─── .vscode/
@@ -217,11 +222,11 @@ C:\furiosa_study\
 
 **기간:** 2026-08-31 ~ 2026-12-24 (토요일, 일요일, 법정 공휴일 제외: 추석 3일, 한글날 1일, 대체공휴일 1일)  
 **총 수업일:** 80일 (640시간)  
-**완료:** 65일 (Day01 ~ Day65)  
-**완료 시간:** 520시간  
-**완료율: 81%**
+**완료:** 68일 (Day01 ~ Day68)  
+**완료 시간:** 544시간  
+**완료율: 85%**
 
 ---
 
-**마지막 업데이트:** 2026-12-03  
-**최근 학습:** [Day65](docs/Day65.md) - PyTorch train_test_split & 이진 분류 (BCELoss · accuracy_score) & 회귀 (MSELoss · r2_score)
+**마지막 업데이트:** 2026-12-08  
+**최근 학습:** [Day68](docs/Day68.md) - PyTorch 다중 분류 (CrossEntropyLoss · argmax: iris) & 랜덤 고정 (seed)

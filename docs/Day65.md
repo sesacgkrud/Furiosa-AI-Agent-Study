@@ -279,4 +279,4 @@ train_test_split (numpy / pandas)
 
 ---
 
-[⬅️ Day64](Day64.md) · [🏠 전체 목차](../README.md)
+[⬅️ Day64](Day64.md) · [🏠 전체 목차](../README.md) · [Day68 ➡️](Day68.md)
