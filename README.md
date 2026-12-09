@@ -78,6 +78,7 @@ AI 개발자 양성 과정 학습 기록입니다. 각 Day를 클릭하면 그�
 | **Day66** | You Only Look Once: Unified, Real-Time Object Detection (YOLO) 논문 발표 | 2026-12-04 | YOLO, Real-Time Object Detection |
 | **Day67** | 순전파 · 역전파 손계산 (연쇄 법칙으로 기울기를 구해 가중치 갱신) | 2026-12-07 | 순전파, 역전파, 연쇄 법칙 (Chain Rule), 가중치 갱신 |
 | **[Day68](docs/Day68.md)** | PyTorch 다중 분류 (CrossEntropyLoss · argmax · accuracy_score: iris) & 랜덤 고정 (random · numpy · torch · cuda seed) | 2026-12-08 | nn.CrossEntropyLoss, torch.long, torch.argmax, torch.manual_seed, 랜덤 고정 |
+| **[Day69](docs/Day69.md)** | 파이썬 클래스 상속 (__init__ 생성자 · super().__init__ 실행 순서) & 부모 · 자식 클래스 변수 (super().babo + self.cheonje = 9) & PyTorch class Model (nn.Module · forward · Dropout: iris · california · cancer · wine) | 2026-12-09 | class, 상속, __init__, self, super().__init__, 클래스 변수, super(), nn.Module, forward, nn.Dropout |
 
 ---
 
@@ -156,9 +157,10 @@ C:\furiosa_study\
 │   ├── f30_overlap_eager1.py ~ f30_overlap_eager2.py                 (Day51)
 │   ├── f31_tool_test.py ~ f34_multi_tools.py, kingkeras.py           (Day54)
 │   └── f35_agent1.py ~ f39_agent_project.py                          (Day57)
-├─── python/                                                          (파이썬 map · lambda · 데코레이터 실습)
+├─── python/                                                          (파이썬 map · lambda · 데코레이터 · 클래스 실습)
 │   ├── p01_map.py ~ p02_lambda3.py                                   (Day48)
-│   └── p03_Decorator.py ~ p04_Deco_timer.py                          (Day54)
+│   ├── p03_Decorator.py ~ p04_Deco_timer.py                          (Day54)
+│   └── p05_class_init01.py ~ p05_class_init02.py                     (Day69)
 ├─── python_pkg/                                                      (파이썬 모듈 · 패키지 실습)
 │   ├── p01_car.py ~ p51_from_module.py                               (Day45)
 │   └── machine/, machine/test/                                       (Day45 패키지 실습 모듈)
@@ -170,7 +172,8 @@ C:\furiosa_study\
 │   ├── torch04_1.py, torch04_2_gpu.py                                (Day63)
 │   ├── torch05_scale.py ~ torch09_train_test1.py                     (Day64)
 │   ├── torch09_train_test2.py ~ torch11_regression_02_diabetes.py    (Day65)
-│   └── torch12_multiple_00_iris.py, torch13_random_fix.py            (Day68)
+│   ├── torch12_multiple_00_iris.py, torch13_random_fix.py            (Day68)
+│   └── torch14_class00_iris.py ~ torch14_class08_wine.py             (Day69)
 ├─── _save/                                                           (저장한 모델 / 가중치 - .gitignore 제외)
 │   ├── keras29/ ~ keras34/                                           (model.save / save_weights / ModelCheckpoint 저장 파일)
 │   ├── keras44/                                                      (cat_dog MCP 저장 파일)
@@ -208,7 +211,7 @@ C:\furiosa_study\
 ├─── docs/                                                            (Day별 상세 학습 기록)
 │   ├── Day01.md
 │   ├── Day02.md
-│   └── ... Day68.md
+│   └── ... Day69.md
 ├─── README.md                                                        (전체 목차)
 ├─── dataset.txt                                                      (실습 데이터셋 번호 · 이름 목록)
 ├─── .env                                                             (API 키 - .gitignore 제외)
@@ -222,11 +225,11 @@ C:\furiosa_study\
 
 **기간:** 2026-08-31 ~ 2026-12-24 (토요일, 일요일, 법정 공휴일 제외: 추석 3일, 한글날 1일, 대체공휴일 1일)  
 **총 수업일:** 80일 (640시간)  
-**완료:** 68일 (Day01 ~ Day68)  
-**완료 시간:** 544시간  
-**완료율: 85%**
+**완료:** 69일 (Day01 ~ Day69)  
+**완료 시간:** 552시간  
+**완료율: 86%**
 
 ---
 
-**마지막 업데이트:** 2026-12-08  
-**최근 학습:** [Day68](docs/Day68.md) - PyTorch 다중 분류 (CrossEntropyLoss · argmax: iris) & 랜덤 고정 (seed)
+**마지막 업데이트:** 2026-12-09  
+**최근 학습:** [Day69](docs/Day69.md) - 파이썬 클래스 상속 (__init__ · super().__init__) & 클래스 변수 (super().babo) & PyTorch class Model (nn.Module · forward)

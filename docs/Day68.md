@@ -202,4 +202,4 @@ y shape          (N, 1)  unsqueeze(1)                 (N,)
 
 ---
 
-[⬅️ Day65](Day65.md) · [🏠 전체 목차](../README.md)
+[⬅️ Day65](Day65.md) · [🏠 전체 목차](../README.md) · [Day69 ➡️](Day69.md)
