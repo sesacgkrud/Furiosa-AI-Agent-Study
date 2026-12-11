@@ -80,6 +80,7 @@ AI 개발자 양성 과정 학습 기록입니다. 각 Day를 클릭하면 그�
 | **[Day68](docs/Day68.md)** | PyTorch 다중 분류 (CrossEntropyLoss · argmax · accuracy_score: iris) & 랜덤 고정 (random · numpy · torch · cuda seed) | 2026-12-08 | nn.CrossEntropyLoss, torch.long, torch.argmax, torch.manual_seed, 랜덤 고정 |
 | **[Day69](docs/Day69.md)** | 파이썬 클래스 상속 (__init__ 생성자 · super().__init__ 실행 순서) & 부모 · 자식 클래스 변수 (super().babo + self.cheonje = 9) & PyTorch class Model (nn.Module · forward · Dropout: iris · california · cancer · wine) | 2026-12-09 | class, 상속, __init__, self, super().__init__, 클래스 변수, super(), nn.Module, forward, nn.Dropout |
 | **Day70** | LLMs Get Lost in Multi-Turn Conversation 논문 발표 | 2026-12-10 | LLMs Get Lost in Multi-Turn Conversation, Multi-Turn |
+| **Day71** | Kaggle NameThatLLM & AI Factory 2026 LangChain Personal Agent Hackathon 발표 & 최종 프로젝트 진행 | 2026-12-11 | NameThatLLM, LangChain Personal Agent Hackathon, 최종 프로젝트 |
 
 ---
 
@@ -226,11 +227,11 @@ C:\furiosa_study\
 
 **기간:** 2026-08-31 ~ 2026-12-24 (토요일, 일요일, 법정 공휴일 제외: 추석 3일, 한글날 1일, 대체공휴일 1일)  
 **총 수업일:** 80일 (640시간)  
-**완료:** 70일 (Day01 ~ Day70)  
-**완료 시간:** 560시간  
-**완료율: 88%**
+**완료:** 71일 (Day01 ~ Day71)  
+**완료 시간:** 568시간  
+**완료율: 89%**
 
 ---
 
-**마지막 업데이트:** 2026-12-10  
-**최근 학습:** Day70 - LLMs Get Lost in Multi-Turn Conversation 논문 발표
+**마지막 업데이트:** 2026-12-11  
+**최근 학습:** Day71 - Kaggle NameThatLLM & AI Factory 2026 LangChain Personal Agent Hackathon 발표 & 최종 프로젝트 진행
