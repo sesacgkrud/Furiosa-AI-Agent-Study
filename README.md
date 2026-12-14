@@ -81,6 +81,7 @@ AI 개발자 양성 과정 학습 기록입니다. 각 Day를 클릭하면 그�
 | **[Day69](docs/Day69.md)** | 파이썬 클래스 상속 (__init__ 생성자 · super().__init__ 실행 순서) & 부모 · 자식 클래스 변수 (super().babo + self.cheonje = 9) & PyTorch class Model (nn.Module · forward · Dropout: iris · california · cancer · wine) | 2026-12-09 | class, 상속, __init__, self, super().__init__, 클래스 변수, super(), nn.Module, forward, nn.Dropout |
 | **Day70** | LLMs Get Lost in Multi-Turn Conversation 논문 발표 | 2026-12-10 | LLMs Get Lost in Multi-Turn Conversation, Multi-Turn |
 | **Day71** | Kaggle NameThatLLM & AI Factory 2026 LangChain Personal Agent Hackathon 발표 & 최종 프로젝트 진행 | 2026-12-11 | NameThatLLM, LangChain Personal Agent Hackathon, 최종 프로젝트 |
+| **[Day72](docs/Day72.md)** | PyTorch TensorDataset · DataLoader batch 훈련 (train · evaluate 함수 loader 반복 · torch.cat: cancer · iris · california · wine) | 2026-12-14 | TensorDataset, DataLoader, batch_size, shuffle, iter · next, torch.cat |
 
 ---
 
@@ -175,7 +176,8 @@ C:\furiosa_study\
 │   ├── torch05_scale.py ~ torch09_train_test1.py                     (Day64)
 │   ├── torch09_train_test2.py ~ torch11_regression_02_diabetes.py    (Day65)
 │   ├── torch12_multiple_00_iris.py, torch13_random_fix.py            (Day68)
-│   └── torch14_class00_iris.py ~ torch14_class08_wine.py             (Day69)
+│   ├── torch14_class00_iris.py ~ torch14_class08_wine.py             (Day69)
+│   └── torch15_DataLoader00_iris.py ~ torch15_DataLoader08_wine.py   (Day72)
 ├─── _save/                                                           (저장한 모델 / 가중치 - .gitignore 제외)
 │   ├── keras29/ ~ keras34/                                           (model.save / save_weights / ModelCheckpoint 저장 파일)
 │   ├── keras44/                                                      (cat_dog MCP 저장 파일)
@@ -213,7 +215,7 @@ C:\furiosa_study\
 ├─── docs/                                                            (Day별 상세 학습 기록)
 │   ├── Day01.md
 │   ├── Day02.md
-│   └── ... Day69.md
+│   └── ... Day72.md
 ├─── README.md                                                        (전체 목차)
 ├─── dataset.txt                                                      (실습 데이터셋 번호 · 이름 목록)
 ├─── .env                                                             (API 키 - .gitignore 제외)
@@ -227,11 +229,11 @@ C:\furiosa_study\
 
 **기간:** 2026-08-31 ~ 2026-12-24 (토요일, 일요일, 법정 공휴일 제외: 추석 3일, 한글날 1일, 대체공휴일 1일)  
 **총 수업일:** 80일 (640시간)  
-**완료:** 71일 (Day01 ~ Day71)  
-**완료 시간:** 568시간  
-**완료율: 89%**
+**완료:** 72일 (Day01 ~ Day72)  
+**완료 시간:** 576시간  
+**완료율: 90%**
 
 ---
 
-**마지막 업데이트:** 2026-12-11  
-**최근 학습:** Day71 - Kaggle NameThatLLM & AI Factory 2026 LangChain Personal Agent Hackathon 발표 & 최종 프로젝트 진행
+**마지막 업데이트:** 2026-12-14  
+**최근 학습:** Day72 - PyTorch TensorDataset · DataLoader batch 훈련 (cancer · iris · california · wine)

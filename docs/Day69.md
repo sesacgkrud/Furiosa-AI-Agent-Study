@@ -247,4 +247,4 @@ bbb = Son("재민")               model = Model(4, 3).to(DEVICE)
 
 ---
 
-[⬅️ Day68](Day68.md) · [🏠 전체 목차](../README.md)
+[⬅️ Day68](Day68.md) · [🏠 전체 목차](../README.md) · [Day72 ➡️](Day72.md)
