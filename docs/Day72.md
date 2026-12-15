@@ -246,4 +246,4 @@ epoch 반복 ─> train(loader) : batch 마다 zero_grad -> model -> loss -> bac
 
 ---
 
-[⬅️ Day69](Day69.md) · [🏠 전체 목차](../README.md)
+[⬅️ Day69](Day69.md) · [🏠 전체 목차](../README.md) · [Day73 ➡️](Day73.md)
