@@ -83,6 +83,7 @@ AI 개발자 양성 과정 학습 기록입니다. 각 Day를 클릭하면 그�
 | **Day71** | Kaggle NameThatLLM & AI Factory 2026 LangChain Personal Agent Hackathon 발표 & 최종 프로젝트 진행 | 2026-12-11 | NameThatLLM, LangChain Personal Agent Hackathon, 최종 프로젝트 |
 | **[Day72](docs/Day72.md)** | PyTorch TensorDataset · DataLoader batch 훈련 (train · evaluate 함수 loader 반복 · torch.cat: cancer · iris · california · wine) | 2026-12-14 | TensorDataset, DataLoader, batch_size, shuffle, iter · next, torch.cat |
 | **[Day73](docs/Day73.md)** | PyTorch torchvision MNIST DNN (.data / 255. · reshape · view · TensorDataset · DataLoader) & acc 를 함께 반환하는 train · evaluate | 2026-12-15 | torchvision, MNIST, reshape, view, nn.Sequential, accuracy |
+| **[Day74](docs/Day74.md)** | PyTorch transforms (ToTensor · Lambda · Resize) · Dropout & CNN (Conv2d · MaxPool2d · nn.Flatten): MNIST · FashionMNIST · CIFAR10 · CIFAR100 & torchinfo summary | 2026-12-16 | transforms, Dropout, Conv2d, MaxPool2d, nn.Flatten, torchinfo summary |
 
 ---
 
@@ -179,7 +180,8 @@ C:\furiosa_study\
 │   ├── torch12_multiple_00_iris.py, torch13_random_fix.py            (Day68)
 │   ├── torch14_class00_iris.py ~ torch14_class08_wine.py             (Day69)
 │   ├── torch15_DataLoader00_iris.py ~ torch15_DataLoader08_wine.py   (Day72)
-│   └── torch16_1_mnist.py                                            (Day73)
+│   ├── torch16_1_mnist.py                                            (Day73)
+│   └── torch16_2_mnist_transforms.py ~ torch18_summary.py            (Day74)
 ├─── _save/                                                           (저장한 모델 / 가중치 - .gitignore 제외)
 │   ├── keras29/ ~ keras34/                                           (model.save / save_weights / ModelCheckpoint 저장 파일)
 │   ├── keras44/                                                      (cat_dog MCP 저장 파일)
@@ -205,7 +207,7 @@ C:\furiosa_study\
 │   ├── ddareung/                                                     (Dacon 따릉이 데이터)
 │   ├── kaggle_bike/                                                  (Kaggle Bike Sharing 데이터)
 │   ├── kaggle_santander/                                             (Kaggle Santander 고객 거래 예측 데이터 - .gitignore 제외)
-│   ├── torch/                                                        (torchvision MNIST - torch16_1 download)
+│   ├── torch/                                                        (torchvision MNIST · FashionMNIST · CIFAR10 · CIFAR100 - torch16 ~ torch18 download)
 │   ├── kaggle_jena/                                                  (Kaggle Jena Climate 기상 시계열 데이터 - .gitignore 제외)
 │   ├── image/                                                        (brain / cat_dog / horse-human / rps / man_woman 이미지 - .gitignore 제외)
 │   └── *_npy/                                                        (이미지를 npy 로 저장한 폴더 - .gitignore 제외)
@@ -218,7 +220,7 @@ C:\furiosa_study\
 ├─── docs/                                                            (Day별 상세 학습 기록)
 │   ├── Day01.md
 │   ├── Day02.md
-│   └── ... Day73.md
+│   └── ... Day74.md
 ├─── README.md                                                        (전체 목차)
 ├─── dataset.txt                                                      (실습 데이터셋 번호 · 이름 목록)
 ├─── .env                                                             (API 키 - .gitignore 제외)
@@ -232,11 +234,11 @@ C:\furiosa_study\
 
 **기간:** 2026-08-31 ~ 2026-12-24 (토요일, 일요일, 법정 공휴일 제외: 추석 3일, 한글날 1일, 대체공휴일 1일)  
 **총 수업일:** 80일 (640시간)  
-**완료:** 73일 (Day01 ~ Day73)  
-**완료 시간:** 584시간  
-**완료율: 91%**
+**완료:** 74일 (Day01 ~ Day74)  
+**완료 시간:** 592시간  
+**완료율: 93%**
 
 ---
 
-**마지막 업데이트:** 2026-12-15  
-**최근 학습:** Day73 - PyTorch torchvision MNIST DNN & acc 를 함께 반환하는 train · evaluate
+**마지막 업데이트:** 2026-12-16  
+**최근 학습:** Day74 - PyTorch transforms · Dropout · CNN (Conv2d · MaxPool2d · nn.Flatten) 이미지 분류 & torchinfo summary

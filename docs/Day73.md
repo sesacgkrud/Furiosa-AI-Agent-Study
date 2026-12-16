@@ -170,4 +170,4 @@ return epoch_loss / len(loader), epoch_acc / len(loader)   batch 평균 loss · 
 
 ---
 
-[⬅️ Day72](Day72.md) · [🏠 전체 목차](../README.md)
+[⬅️ Day72](Day72.md) · [🏠 전체 목차](../README.md) · [Day74 ➡️](Day74.md)
