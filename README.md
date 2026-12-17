@@ -84,6 +84,7 @@ AI 개발자 양성 과정 학습 기록입니다. 각 Day를 클릭하면 그�
 | **[Day72](docs/Day72.md)** | PyTorch TensorDataset · DataLoader batch 훈련 (train · evaluate 함수 loader 반복 · torch.cat: cancer · iris · california · wine) | 2026-12-14 | TensorDataset, DataLoader, batch_size, shuffle, iter · next, torch.cat |
 | **[Day73](docs/Day73.md)** | PyTorch torchvision MNIST DNN (.data / 255. · reshape · view · TensorDataset · DataLoader) & acc 를 함께 반환하는 train · evaluate | 2026-12-15 | torchvision, MNIST, reshape, view, nn.Sequential, accuracy |
 | **[Day74](docs/Day74.md)** | PyTorch transforms (ToTensor · Lambda · Resize) · Dropout & CNN (Conv2d · MaxPool2d · nn.Flatten): MNIST · FashionMNIST · CIFAR10 · CIFAR100 & torchinfo summary | 2026-12-16 | transforms, Dropout, Conv2d, MaxPool2d, nn.Flatten, torchinfo summary |
+| **Day75** | Atlas 논문 발표 & 최종 프로젝트 진행 | 2026-12-17 | Atlas, 최종 프로젝트 |
 
 ---
 
@@ -234,11 +235,11 @@ C:\furiosa_study\
 
 **기간:** 2026-08-31 ~ 2026-12-24 (토요일, 일요일, 법정 공휴일 제외: 추석 3일, 한글날 1일, 대체공휴일 1일)  
 **총 수업일:** 80일 (640시간)  
-**완료:** 74일 (Day01 ~ Day74)  
-**완료 시간:** 592시간  
-**완료율: 93%**
+**완료:** 75일 (Day01 ~ Day75)  
+**완료 시간:** 600시간  
+**완료율: 94%**
 
 ---
 
-**마지막 업데이트:** 2026-12-16  
-**최근 학습:** Day74 - PyTorch transforms · Dropout · CNN (Conv2d · MaxPool2d · nn.Flatten) 이미지 분류 & torchinfo summary
+**마지막 업데이트:** 2026-12-17  
+**최근 학습:** Day75 - Atlas 논문 발표 & 최종 프로젝트 진행
