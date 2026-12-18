@@ -283,4 +283,4 @@ CNN : image (1, 28, 28) ─ Resize(56) ─> (1, 56, 56)      ─> Conv2d -> MaxP
 
 ---
 
-[⬅️ Day73](Day73.md) · [🏠 전체 목차](../README.md)
+[⬅️ Day73](Day73.md) · [🏠 전체 목차](../README.md) · [Day76 ➡️](Day76.md)
