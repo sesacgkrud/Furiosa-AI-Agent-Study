@@ -86,6 +86,7 @@ AI 개발자 양성 과정 학습 기록입니다. 각 Day를 클릭하면 그�
 | **[Day74](docs/Day74.md)** | PyTorch transforms (ToTensor · Lambda · Resize) · Dropout & CNN (Conv2d · MaxPool2d · nn.Flatten): MNIST · FashionMNIST · CIFAR10 · CIFAR100 & torchinfo summary | 2026-12-16 | transforms, Dropout, Conv2d, MaxPool2d, nn.Flatten, torchinfo summary |
 | **Day75** | Atlas 논문 발표 & 최종 프로젝트 진행 | 2026-12-17 | Atlas, 최종 프로젝트 |
 | **[Day76](docs/Day76.md)** | PyTorch RNN · LSTM 시계열 예측 (nn.RNN · nn.LSTM · batch_first · x[:, -1, :]) & reshape · view · contiguous | 2026-12-18 | nn.RNN, nn.LSTM, batch_first, timesteps, view, contiguous |
+| **Day77** | 최종 프로젝트 발표 리허설 | 2026-12-21 | 최종 프로젝트, 발표 리허설 |
 
 ---
 
@@ -237,11 +238,11 @@ C:\furiosa_study\
 
 **기간:** 2026-08-31 ~ 2026-12-24 (토요일, 일요일, 법정 공휴일 제외: 추석 3일, 한글날 1일, 대체공휴일 1일)  
 **총 수업일:** 80일 (640시간)  
-**완료:** 76일 (Day01 ~ Day76)  
-**완료 시간:** 608시간  
-**완료율: 95%**
+**완료:** 77일 (Day01 ~ Day77)  
+**완료 시간:** 616시간  
+**완료율: 96%**
 
 ---
 
-**마지막 업데이트:** 2026-12-18  
-**최근 학습:** Day76 - PyTorch RNN · LSTM 시계열 예측 & reshape · view · contiguous
+**마지막 업데이트:** 2026-12-21  
+**최근 학습:** Day77 - 최종 프로젝트 발표 리허설
