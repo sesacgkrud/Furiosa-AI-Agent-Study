@@ -87,6 +87,7 @@ AI 개발자 양성 과정 학습 기록입니다. 각 Day를 클릭하면 그�
 | **Day75** | Atlas 논문 발표 & 최종 프로젝트 진행 | 2026-12-17 | Atlas, 최종 프로젝트 |
 | **[Day76](docs/Day76.md)** | PyTorch RNN · LSTM 시계열 예측 (nn.RNN · nn.LSTM · batch_first · x[:, -1, :]) & reshape · view · contiguous | 2026-12-18 | nn.RNN, nn.LSTM, batch_first, timesteps, view, contiguous |
 | **Day77** | 최종 프로젝트 발표 리허설 | 2026-12-21 | 최종 프로젝트, 발표 리허설 |
+| **[Day78](docs/Day78.md)** | PyTorch Custom Dataset (Dataset 상속 · `__init__` · `__len__` · `__getitem__`) & MNIST CustomDataset + CNN | 2026-12-22 | Dataset, `__getitem__`, `__len__`, DataLoader, TensorDataset, CNN |
 
 ---
 
@@ -185,7 +186,8 @@ C:\furiosa_study\
 │   ├── torch15_DataLoader00_iris.py ~ torch15_DataLoader08_wine.py   (Day72)
 │   ├── torch16_1_mnist.py                                            (Day73)
 │   ├── torch16_2_mnist_transforms.py ~ torch18_summary.py            (Day74)
-│   └── torch19_RNN1.py ~ torch21_LSTM1.py                            (Day76)
+│   ├── torch19_RNN1.py ~ torch21_LSTM1.py                            (Day76)
+│   └── torch22_CustomDataset1.py ~ torch23_CustomDataset5_Mnist.py   (Day78)
 ├─── _save/                                                           (저장한 모델 / 가중치 - .gitignore 제외)
 │   ├── keras29/ ~ keras34/                                           (model.save / save_weights / ModelCheckpoint 저장 파일)
 │   ├── keras44/                                                      (cat_dog MCP 저장 파일)
@@ -224,7 +226,7 @@ C:\furiosa_study\
 ├─── docs/                                                            (Day별 상세 학습 기록)
 │   ├── Day01.md
 │   ├── Day02.md
-│   └── ... Day76.md
+│   └── ... Day78.md
 ├─── README.md                                                        (전체 목차)
 ├─── dataset.txt                                                      (실습 데이터셋 번호 · 이름 목록)
 ├─── .env                                                             (API 키 - .gitignore 제외)
@@ -238,11 +240,11 @@ C:\furiosa_study\
 
 **기간:** 2026-08-31 ~ 2026-12-24 (토요일, 일요일, 법정 공휴일 제외: 추석 3일, 한글날 1일, 대체공휴일 1일)  
 **총 수업일:** 80일 (640시간)  
-**완료:** 77일 (Day01 ~ Day77)  
-**완료 시간:** 616시간  
-**완료율: 96%**
+**완료:** 78일 (Day01 ~ Day78)  
+**완료 시간:** 624시간  
+**완료율: 98%**
 
 ---
 
-**마지막 업데이트:** 2026-12-21  
-**최근 학습:** Day77 - 최종 프로젝트 발표 리허설
+**마지막 업데이트:** 2026-12-22  
+**최근 학습:** Day78 - PyTorch Custom Dataset & MNIST CustomDataset + CNN

@@ -261,4 +261,4 @@ x.contiguous().view(-1, 3*32)                     view 전에 memory 를 연속�
 
 ---
 
-[⬅️ Day74](Day74.md) · [🏠 전체 목차](../README.md)
+[⬅️ Day74](Day74.md) · [🏠 전체 목차](../README.md) · [Day78 ➡️](Day78.md)
