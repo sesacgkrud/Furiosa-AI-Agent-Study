@@ -88,6 +88,7 @@ AI 개발자 양성 과정 학습 기록입니다. 각 Day를 클릭하면 그�
 | **[Day76](docs/Day76.md)** | PyTorch RNN · LSTM 시계열 예측 (nn.RNN · nn.LSTM · batch_first · x[:, -1, :]) & reshape · view · contiguous | 2026-12-18 | nn.RNN, nn.LSTM, batch_first, timesteps, view, contiguous |
 | **Day77** | 최종 프로젝트 발표 리허설 | 2026-12-21 | 최종 프로젝트, 발표 리허설 |
 | **[Day78](docs/Day78.md)** | PyTorch Custom Dataset (Dataset 상속 · `__init__` · `__len__` · `__getitem__`) & MNIST CustomDataset + CNN | 2026-12-22 | Dataset, `__getitem__`, `__len__`, DataLoader, TensorDataset, CNN |
+| **Day79** | 최종 프로젝트 발표 | 2026-12-23 | 최종 프로젝트, 발표 |
 
 ---
 
@@ -240,11 +241,11 @@ C:\furiosa_study\
 
 **기간:** 2026-08-31 ~ 2026-12-24 (토요일, 일요일, 법정 공휴일 제외: 추석 3일, 한글날 1일, 대체공휴일 1일)  
 **총 수업일:** 80일 (640시간)  
-**완료:** 78일 (Day01 ~ Day78)  
-**완료 시간:** 624시간  
-**완료율: 98%**
+**완료:** 79일 (Day01 ~ Day79)  
+**완료 시간:** 632시간  
+**완료율: 99%**
 
 ---
 
-**마지막 업데이트:** 2026-12-22  
-**최근 학습:** Day78 - PyTorch Custom Dataset & MNIST CustomDataset + CNN
+**마지막 업데이트:** 2026-12-23  
+**최근 학습:** Day79 - 최종 프로젝트 발표
