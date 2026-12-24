@@ -89,6 +89,7 @@ AI 개발자 양성 과정 학습 기록입니다. 각 Day를 클릭하면 그�
 | **Day77** | 최종 프로젝트 발표 리허설 | 2026-12-21 | 최종 프로젝트, 발표 리허설 |
 | **[Day78](docs/Day78.md)** | PyTorch Custom Dataset (Dataset 상속 · `__init__` · `__len__` · `__getitem__`) & MNIST CustomDataset + CNN | 2026-12-22 | Dataset, `__getitem__`, `__len__`, DataLoader, TensorDataset, CNN |
 | **Day79** | 최종 프로젝트 발표 | 2026-12-23 | 최종 프로젝트, 발표 |
+| **[Day80](docs/Day80.md)** | PyTorch Netflix 주가 예측 (pandas csv → Custom Dataset timesteps 30 · MinMax → nn.LSTM 회귀) | 2026-12-24 | pd.read_csv, Custom Dataset, timesteps, MinMax, nn.LSTM, 시계열 회귀 |
 
 ---
 
@@ -188,7 +189,8 @@ C:\furiosa_study\
 │   ├── torch16_1_mnist.py                                            (Day73)
 │   ├── torch16_2_mnist_transforms.py ~ torch18_summary.py            (Day74)
 │   ├── torch19_RNN1.py ~ torch21_LSTM1.py                            (Day76)
-│   └── torch22_CustomDataset1.py ~ torch23_CustomDataset5_Mnist.py   (Day78)
+│   ├── torch22_CustomDataset1.py ~ torch23_CustomDataset5_Mnist.py   (Day78)
+│   └── torch24_netfilx.py                                            (Day80)
 ├─── _save/                                                           (저장한 모델 / 가중치 - .gitignore 제외)
 │   ├── keras29/ ~ keras34/                                           (model.save / save_weights / ModelCheckpoint 저장 파일)
 │   ├── keras44/                                                      (cat_dog MCP 저장 파일)
@@ -215,6 +217,7 @@ C:\furiosa_study\
 │   ├── kaggle_bike/                                                  (Kaggle Bike Sharing 데이터)
 │   ├── kaggle_santander/                                             (Kaggle Santander 고객 거래 예측 데이터 - .gitignore 제외)
 │   ├── torch/                                                        (torchvision MNIST · FashionMNIST · CIFAR10 · CIFAR100 - torch16 ~ torch18 download)
+│   ├── netflix/                                                      (Netflix 주가 CSV train · test - torch24)
 │   ├── kaggle_jena/                                                  (Kaggle Jena Climate 기상 시계열 데이터 - .gitignore 제외)
 │   ├── image/                                                        (brain / cat_dog / horse-human / rps / man_woman 이미지 - .gitignore 제외)
 │   └── *_npy/                                                        (이미지를 npy 로 저장한 폴더 - .gitignore 제외)
@@ -227,7 +230,7 @@ C:\furiosa_study\
 ├─── docs/                                                            (Day별 상세 학습 기록)
 │   ├── Day01.md
 │   ├── Day02.md
-│   └── ... Day78.md
+│   └── ... Day80.md
 ├─── README.md                                                        (전체 목차)
 ├─── dataset.txt                                                      (실습 데이터셋 번호 · 이름 목록)
 ├─── .env                                                             (API 키 - .gitignore 제외)
@@ -241,11 +244,11 @@ C:\furiosa_study\
 
 **기간:** 2026-08-31 ~ 2026-12-24 (토요일, 일요일, 법정 공휴일 제외: 추석 3일, 한글날 1일, 대체공휴일 1일)  
 **총 수업일:** 80일 (640시간)  
-**완료:** 79일 (Day01 ~ Day79)  
-**완료 시간:** 632시간  
-**완료율: 99%**
+**완료:** 80일 (Day01 ~ Day80)  
+**완료 시간:** 640시간  
+**완료율: 100%**
 
 ---
 
-**마지막 업데이트:** 2026-12-23  
-**최근 학습:** Day79 - 최종 프로젝트 발표
+**마지막 업데이트:** 2026-12-24  
+**최근 학습:** Day80 - PyTorch Netflix 주가 예측 (Custom Dataset + nn.LSTM)

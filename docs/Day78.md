@@ -279,4 +279,4 @@ DataLoader ─ len(dataset) ─> index 섞기 (shuffle) ─> dataset[i] x batch_
 
 ---
 
-[⬅️ Day76](Day76.md) · [🏠 전체 목차](../README.md)
+[⬅️ Day76](Day76.md) · [🏠 전체 목차](../README.md) · [Day80 ➡️](Day80.md)
